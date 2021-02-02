@@ -1,4 +1,5 @@
 Meeting Lab 1 02/02:
+
 People present:
 Elias Llera
 Diego Cabas
