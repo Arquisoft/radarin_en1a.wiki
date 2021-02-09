@@ -7,4 +7,6 @@ Work for next week:
     Assign the issues.
     Start working on the documentation.
 
+Deadline for the documentation: 2 weeks.
+
 Minute writer: Francisco.
