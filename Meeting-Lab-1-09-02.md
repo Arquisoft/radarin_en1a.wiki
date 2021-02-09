@@ -1,0 +1,10 @@
+Meeting Lab 2 09/02:
+
+People present: Elias Llera, Diego Cabas, Jairo García, Sergio García, Francisco Díaz-Pache
+
+Work for next week:
+
+    Assign the issues.
+    Start working on the documentation.
+
+Minute writer: Francisco.
