@@ -3,6 +3,6 @@ People present: Diego Cabas Jairo García Sergio García Francisco Díaz-Pache
 * Deleting Friends: pods remove location permissions [refresh public key]
 * Hiding temporaly ubications on pods, preferable to block friends solution
 * DB System: store last location of users
-* Notifications: customizable regarding range or amount of notifications desired to be sent
+* Notifications: customizable regarding range or amount of notifications desired to be sent.
 Work for next week: starting developing the main components and behaviour of our application
 Minute writer: Diego
