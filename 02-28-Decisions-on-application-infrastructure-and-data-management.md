@@ -7,4 +7,5 @@ People present: Diego Cabas Jairo García Sergio García Francisco Díaz-Pache
 
 Work for next week: 
 Starting developing the main components and behaviour of our application
+
 Minute writer: Diego
