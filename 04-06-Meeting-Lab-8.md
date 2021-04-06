@@ -6,15 +6,15 @@ Work today:
 
 Work for next week:
 
-Heroku & GitHub actions
-Finish the application:
+    Heroku & GitHub actions
+    Finish the application:
 	- Friend list.
 	- Add or delete locations to stored locations.
 	- Profile avatars in the map.
 	- Update browser location to the pod.
 	- Refresh system based on priorities.
 	- Display friend's info when clicked the icon.
-Tests
-Documentation
+    Tests
+    Documentation
 
 Minute writer: Francisco
