@@ -7,3 +7,4 @@ We arranged a meeting to work in group. These were the things we did on this mee
 * Added a criteria of unrepeated locations added.
 * Sketch of the algorithm to optimize the list of users nearby.
 
+Minute writer: Sergio.
