@@ -2,8 +2,8 @@
 
 Today we had the prototype review of the first release, some  of the conclusions were:
 
-Fixed small bug with the friend list.
-Discussed matters and created related issues:
+* Fixed small bug with the friend list.
+* Discussed matters and created related issues:
 > * Create files automatically instead of having the user create them
 > * Ask for permissions when login in instead of having the user give them
 > * Add an alias to the saved locations
