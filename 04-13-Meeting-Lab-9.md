@@ -17,4 +17,4 @@ Discussed matters and created related issues:
 * Write about the reasons behind using react native instead of an API
 * Research and use Cordoba resources to deploy a mobile application
 
-Minute writer: Sergio.
+Minute writer: Sergio(notes by hand during the meeting) and Jairo(transcription).
